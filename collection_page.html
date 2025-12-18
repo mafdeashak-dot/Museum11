@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="zxx">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Home</title>
+    <link rel="stylesheet" href="style.css">
+        <link rel="icon" type="image/png" href="images.jpeg">
+        
+
+<style>
+    
+.carousel-3d {
+    width: 300px;
+    height: 200px;
+    margin: 80px auto;
+    perspective: 900px;
+}
+
+.spinner {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    transform-style: preserve-3d;
+    animation: rotate 12s linear infinite;
+}
+
+.spinner img {
+    position: absolute;
+    width: 240px;
+    height: 150px;
+    object-fit: cover;
+    left: 30px;
+    top: 25px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+    transition: 4s;
+}
+
+.spinner img:nth-child(1) { transform: rotateY(0deg)   translateZ(300px); }
+.spinner img:nth-child(2) { transform: rotateY(60deg)  translateZ(300px); }
+.spinner img:nth-child(3) { transform: rotateY(120deg) translateZ(300px); }
+.spinner img:nth-child(4) { transform: rotateY(180deg) translateZ(300px); }
+.spinner img:nth-child(5) { transform: rotateY(240deg) translateZ(300px); }
+.spinner img:nth-child(6) { transform: rotateY(300deg) translateZ(300px); }
+
+@keyframes rotate {
+    from { transform: rotateY(0deg); }
+    to   { transform: rotateY(360deg); }
+}
+
+.spinner:hover {
+    cursor: pointer;
+    animation-play-state: paused;
+}
+</style>
+
+
+
+</head>
+<body>
+
+<header>
+    <div class="logo"><img src="images.jpeg" >Egypt Tourism</div>
+
+   
+    <nav>
+
+        <ul>
+            <li><a href="#banner-area" class="active">Home</a></li>
+            <li><a href="#about-section"> About</a></li>
+            <li><a href="#gallery-section"> Gallery</a></li>
+            <li><a href="#events-section"> Tours</a></li>
+            <li><a href="#ticket-section"> Ticket</a></li>
+            <li><a href="#review-section"> Review</a></li>
+            <li><a href="#contact-section"> Contact</a></li>
+        </ul>
+    </nav>
+       <div class="menu-toggle">&#9776;</div>
+
+</header>
+
+<section class="banner-area" id="banner-area">
+    <div class="banner-content">
+        <h1>Welcome to Egypt</h1>
+        <p>Egypt offers a unique blend of ancient history, vibrant culture, and breathtaking landscapes, making it one of the most fascinating travel destinations in the world.</p>
+        <a href="#events-section" class="button">Get Started</a>
+    </div>
+</section>
+
+
+
+
+<br><br>
+<br>
+<br>
+<br>
+
+
+<div class="carousel">
+    <div class="carousel-track">
+        <div class="slide">
+            <img src="IMAGE.jpg" alt="">
+            <img src="ramses.jpg" alt="">
+            <img src="PYRAMIDS.jpg" alt="">
+            <img src="abohoul.jpg" alt="">
+            <img src="timple.jpg" alt="">
+        </div>
+
+        <div class="slide">
+              <img src="IMAGE.jpg" alt="">
+            <img src="ramses.jpg" alt="">
+            <img src="PYRAMIDS.jpg" alt="">
+            <img src="abohoul.jpg" alt="">
+            <img src="timple.jpg" alt="">
+        </div>
+    </div>
+</div>
+
+
+
+<div class="carousel-3d">
+    <div class="spinner">
+        <img src="IMAGE.jpg" alt="">
+            <img src="ramses.jpg" alt="">
+            <img src="PYRAMIDS.jpg" alt="">
+            <img src="abohoul.jpg" alt="">
+            <img src="timple.jpg" alt="">
+                        <img src="PYRAMIDS.jpg" alt="">
+
+    </div>
+</div>
+
+
+
+
+<section class="gallery">
+
+    <div class="item">
+        <img src="IMAGE.jpg" alt=" Grand Egyptian Museum (GEM)">
+        <div class="text">
+            <p>
+            <span>Grand Egyptian Museum (GEM)</span>
+“Opened in November 2025 near the Giza Pyramids, the Grand Egyptian Museum houses over 100,000 artifacts, including 5,000+ treasures from Tutankhamun’s tomb. Its modern design features a large glass atrium with views of the pyramids.”
+            </p>
+          <a href="https://ar.wikipedia.org/wiki/%D8%A7%D9%84%D9%85%D8%AA%D8%AD%D9%81_%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A_%D8%A7%D9%84%D9%83%D8%A8%D9%8A%D8%B1"  target="_blank">  <button>Read More</button></a>
+        </div>
+    </div>
+ <div class="item">
+        <img src="ramses.jpg" alt="Ramses Statue">
+        <div class="text">
+            <p>
+                <span>The statue of Ramses</span> II is a magnificent representation of one of Egypt’s greatest pharaohs, showcasing his power and divine authority.
+                Carved from stone, it highlights the detailed craftsmanship of ancient Egyptian sculptors and their dedication to honoring their rulers.
+            </p>
+          <a href="https://ar.wikipedia.org/wiki/%D8%AA%D9%85%D8%AB%D8%A7%D9%84_%D8%B1%D9%85%D8%B3%D9%8A%D8%B3_%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A"  target="_blank">  <button>Read More</button></a>
+        </div>
+    </div>
+
+     <div class="item">
+        <img src="PYRAMIDS.jpg" alt="PYRAMIDS">
+        <div class="text">
+            <p>
+             <span> The Pyramids of Giza</span>
+“Built over 4,500 years ago, the Giza Pyramids are among the world’s oldest and most iconic monuments. They served as royal tombs for the Pharaohs Khufu, Khafre, and Menkaure, and remain one of the Seven Wonders of the Ancient World.”
+            </p>
+          <a href="https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88_%D8%A7%D9%84%D9%87%D9%88%D9%84"  target="_blank">  <button>Read More</button></a>
+        </div>
+    </div>
+
+     <div class="item">
+        <img src="abohoul.jpg" alt="Ramses Statue">
+        <div class="text">
+            <p>
+               <span> The Great Sphinx of Giza</span>
+“The Sphinx, carved over 4,500 years ago, is a limestone statue with a lion’s body and human head, symbolizing strength and wisdom, guarding the Giza Plateau.”            </p>
+          <a href="https://ar.wikipedia.org/wiki/%D8%A3%D8%A8%D9%88_%D8%A7%D9%84%D9%87%D9%88%D9%84"  target="_blank">  <button>Read More</button></a>
+        </div>
+    </div>
+  <div class="item">
+        <img src="timple.jpg" alt="Ramses Statue">
+        <div class="text">
+            <p>
+              <span>Temple of Hatshepsut </span> 
+“Located in Deir el-Bahari, this magnificent mortuary temple was built for Queen Hatshepsut over 3,400 years ago. It is famous for its unique terraces, stunning cliffs, and remarkable architectural design.”
+            </p>
+          <a href="https://ar.wikipedia.org/wiki/%D9%85%D8%B9%D8%A8%D8%AF_%D8%AD%D8%AA%D8%B4%D8%A8%D8%B3%D9%88%D8%AA_(%D8%A7%D9%84%D8%A3%D9%82%D8%B5%D8%B1)"  target="_blank">  <button>Read More</button></a>
+        </div>
+    </div>
+
+</section>
+
+
+
+<section class="about-section" id="about-section">
+    <img src="image3.webp" alt="Egypt Tourism">
+    <div class="about-text">
+        <h2>About Egypt Tourism</h2>
+        <p>Egypt offers a unique blend of ancient history, vibrant culture, and breathtaking landscapes. From the majestic Pyramids of Giza to the tranquil Nile River, the country provides unforgettable experiences for travelers.</p>
+        <p>Our mission is to showcase the beauty and richness of Egyptian heritage, guiding visitors to explore its museums, historical sites, and modern attractions in a comfortable and informative way.</p>
+    </div>
+</section>
+
+
+
+
+
+
+
+<section class="gallery-section" id="gallery-section">
+    <h2>Gallery</h2>
+    <div class="gallery-container">
+      <div class="image_gall"> <img src="peramids.webp" alt="Pyramids"></div> 
+       <div class="image_gall"> <img src="image5.webp" alt="Museum"></div> 
+        <div class="image_gall"> <img src="images.jpg" alt="Ramses Statue"></div> 
+        <div class="image_gall"> <img src="image4.jpg" alt="Nile River"></div> 
+       <div class="image_gall">  <img src="cairo.webp" alt="Cairo Street"></div> 
+        <div class="image_gall"><img src="image3.webp" alt="Ancient Temple"></div> 
+
+   <div class="image_gall"> <img src="IMAGE.jpg" alt="Pyramids"></div> 
+       <div class="image_gall"> <img src="pyramids and abohoul.jpg" alt="Museum"></div> 
+        <div class="image_gall"> <img src="ramses.jpg" alt="Ramses Statue"></div> 
+       <div class="image_gall">  <img src="abohoul.jpg" alt="Cairo Street"></div> 
+        <div class="image_gall"><img src="PYRAMIDS.jpg" alt="Ancient Temple"></div> 
+
+        <div class="image_gall"><img src="meuseum1.jpg" alt="Ancient Temple"></div> 
+        <div class="image_gall"><img src="temle2.jpg" alt="Ancient Temple"></div> 
+
+    </div>
+</section>
+
+
+
+<section class="events-section" id="events-section">
+    <h2>Upcoming Tours</h2>
+    <div class="events-container">
+
+     
+<div class="event-card">
+            <img src="meuseum1.jpg" alt="Nile Cruise">
+            <div class="event-content">
+                <h3>Grand Egyptian Museum Tour</h3>
+                <p>“Discover over 100,000 artifacts at the Grand Egyptian Museum, including treasures from Tutankhamun’s tomb. Experience modern design and breathtaking views of the Giza Pyramids.”</p>
+               <a href="#ticket-section"> <button>Book</button></a>
+            </div>
+        </div>
+
+        <div class="event-card">
+            <img src="temle2.jpg" alt="Nile Cruise">
+            <div class="event-content">
+                <h3>Temples in Luxor & Aswan Tour</h3>
+                <p>“Visit the magnificent temples of Luxor and Aswan. Explore ancient carvings, towering columns, and stunning architecture that tell stories of Egypt’s rich history.”</p>
+               <a href="#ticket-section"> <button>Book</button></a>
+            </div>
+        </div>
+        <div class="event-card">
+            <img src="pyramids and abohoul.jpg" alt="Nile Cruise">
+            <div class="event-content">
+                <h3>Pyramids & Sphinx Tour</h3>
+                <p>“Explore the iconic Pyramids of Giza and the Great Sphinx. Discover ancient history, take stunning photos, and experience the wonders of Egypt up close.”</p>
+               <a href="#ticket-section"> <button>Book</button></a>
+            </div>
+        </div>
+
+        <div class="event-card">
+            <img src="331.jpg" alt="Festival 1">
+            <div class="event-content">
+                <h3>Egyptian Cultural Festival</h3>
+                <p>The Mummies Festival is an annual celebration in Egypt showcasing the ancient royal mummies and rich pharaonic heritage.</p>
+               <a href="#ticket-section"> <button>Book</button></a>
+            </div>
+        </div>
+
+        <div class="event-card">
+            <img src="image5.webp" alt="Museum Night">
+            <div class="event-content">
+                <h3>Museum Night Tour</h3>
+                <p>Explore the museums of Egypt at night with special guided tours and interactive exhibitions.</p>
+               <a href="#ticket-section"> <button>Book</button></a>
+            </div>
+        </div>
+
+        <div class="event-card">
+            <img src="image4.jpg" alt="Nile Cruise">
+            <div class="event-content">
+                <h3>Nile Cruise Experience</h3>
+                <p>Join a luxury Nile cruise with live entertainment, fine dining, and breathtaking views along the river.</p>
+               <a href="#ticket-section"> <button>Book</button></a>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+
+
+
+
+<section class="ticket-section" id="ticket-section">
+    <h2>Book Your Ticket</h2>
+    <form action="#" method="post">
+        <input type="text" name="name" placeholder="Your Name" required>
+        <input type="email" name="email" placeholder="Your Email" required>
+        <input type="tel" name="phone" placeholder="Phone Number" required>
+    <select name="ticket-type" required>
+            <option value="">Select Tour</option>
+            <option value="tour">Egyptian Cultural Festival</option>
+            <option value="tour">Museum Night Tour</option>
+            <option value="tour">Nile Cruise Experience</option>
+              <option value="tour">Grand Egyptian Museum Tour</option>
+            <option value="tour">Temples in Luxor & Aswan Tour</option>
+            <option value="tour">Pyramids & Sphinx Tour</option>
+        </select>
+
+        <select name="ticket-type" required>
+            <option value="">Select Ticket Type</option>
+            <option value="adult">Adult - $150</option>
+            <option value="child">Child - $100</option>
+            <option value="student">Student - $125</option>
+        </select>
+        <input type="date" name="visit-date" required>
+        <button type="submit">Book Now</button>
+    </form>
+</section>
+
+
+
+
+
+
+
+<section class="review-section" id="review-section">
+    <h2>Visitor Reviews</h2>
+    <div class="reviews-container">
+
+  <div class="review-card">
+            <img src="images (2).jpg" alt="Visitor 1">
+            <h3>⭐ Emily S. – UK </h3>
+            <p>“Visiting the Pyramids and the Sphinx was a dream come true. The size of the monuments is unbelievable — photos don’t do them justice. The area is well organized, and the views are stunning, especially during sunset.”</p>
+        </div>
+
+        <div class="review-card">
+            <img src="images (1).jpg" alt="Visitor 2">
+            <h3>⭐ Karim H. – Morocco</h3>
+            <p>“The temples in Luxor and Aswan completely exceeded my expectations. The carvings, colors, and massive columns are incredibly well preserved. Walking through these ancient sites felt like stepping back in time. Truly unforgettable.”</p>
+        </div>
+
+        <div class="review-card">
+            <img src="images (2).jpg" alt="Visitor 3">
+            <h3>⭐ Julia K. – Germany </h3>
+            <p>“The Grand Egyptian Museum is modern, huge, and beautifully designed. The Tutankhamun collection was the highlight for me. Everything is clean, well-lit, and easy to explore — definitely one of the best museums I’ve visited.”</p>
+        </div>
+        <div class="review-card">
+            <img src="images (1).jpg" alt="Visitor 1">
+            <h3>⭐ Ahmed Salah</h3>
+            <p>Amazing experience! The history and architecture of Egypt are breathtaking. Highly recommend visiting the museum.</p>
+        </div>
+
+        <div class="review-card">
+            <img src="images (2).jpg" alt="Visitor 2">
+            <h3>⭐ Fatima Ali</h3>
+            <p>Beautifully maintained exhibits and very informative guides. Loved the statues and artifacts!</p>
+        </div>
+
+        <div class="review-card">
+            <img src="images (1).jpg" alt="Visitor 3">
+            <h3>⭐ Mohamed Hassan</h3>
+            <p>One of the best cultural experiences I've ever had. The gallery layout is perfect for tourists.</p>
+        </div>
+
+    </div>
+</section>
+
+
+
+
+
+<section class="contact-section" id="contact-section">
+    <h2>Contact Us</h2>
+    <form action="#" method="post">
+        <input type="text" name="name" placeholder="Your Name" required>
+        <input type="email" name="email" placeholder="Your Email" required>
+        <input type="text" name="subject" placeholder="Subject" required>
+        <textarea name="message" placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+
+
+
+
+
+<a href="#banner-area" class="scroll_up">
+    <img src="arrow-up.png">
+</a>
+
+
+
+
+
+<footer>
+<div class="footer-container">
+
+
+<div class="footer-box">
+<h3>Egypt Tourism</h3>
+<p>Discover the beauty of Egypt — history, culture, and unforgettable adventures.</p>
+</div>
+
+
+<div class="footer-box">
+<h3>Quick Links</h3>
+<ul>
+<ul>   <li><a href="index.html">Home</a> </li>
+<li><a href="#about-section">About</a></li>
+<li><a href="#gallery-section">Gallery</a></li>
+<li><a href="#events-section">Events</a></li>
+<li><a href="#ticket-section">Ticket</a></li>
+<li><a href="#review-section">Review</a></li>
+<li><a href="#contact-section">Contact</a></li>
+</ul>
+</div>
+
+
+<div class="footer-box">
+<h3>Contact Us</h3>
+<p>Email: support @ egypttourism.com</p>
+<p>Phone: +20 100 000 0000</p>
+<p>Address: Cairo, Egypt</p>
+</div>
+
+
+<div class="footer-box">
+<h3>Follow Us</h3>
+<div class="social">
+<div class="social-item">
+<img src="facebook.png" alt="Facebook">
+<div class="name" style="color: blue;">Facebook</div>
+</div>
+
+
+<div class="social-item">
+<img src="telegram.png" alt="Telegram">
+<div class="name" style="color: aqua;">Telegram</div>
+</div>
+
+
+<div class="social-item">
+<img src="twitter.webp" alt="Twitter">
+<div class="name">Twitter</div>
+</div>
+
+
+<div class="social-item">
+<img src="whatsapp.webp" alt="Whatsapp">
+<div class="name" style="color: rgb(0, 255, 17);">Whatsapp</div>
+</div>
+</div>
+</div>
+
+
+</div>
+
+
+<div class="footer-bottom">
+© 2025 Egypt Tourism. Developed by @Igris.
+</div>
+</footer>
+
+<script src="javascript.js"></script> 
+
+</body>
+</html>
